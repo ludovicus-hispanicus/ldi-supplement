@@ -56,8 +56,14 @@ def per_file(df):
     """filename -> (period, genre, omen_count) from a loaded annotation frame."""
     out = {}
     for fn, g in df.groupby("filename"):
-        period = PERIOD_FOLD.get(g["period"].iloc[0], g["period"].iloc[0])
-        out[fn] = {"period": period, "genre": str(g["genre"].iloc[0]),
+        raw_period, raw_genre = g["period"].iloc[0], g["genre"].iloc[0]
+        if pd.isna(raw_period) or pd.isna(raw_genre):
+            # a draft saved without period/discipline (e.g. an app scratch file):
+            # not part of the corpus yet, so leave it out rather than crash.
+            print(f"  [skip] {fn}: missing period/genre frontmatter (draft?)")
+            continue
+        period = PERIOD_FOLD.get(raw_period, raw_period)
+        out[fn] = {"period": period, "genre": str(raw_genre),
                    "omens": int(g["omen_id"].nunique())}
     return out
 
@@ -71,7 +77,11 @@ def load_frame(base):
 def main():
     # Walk data/: record every .txt and whether it is individually excluded.
     excluded_rels, rel_of_name = set(), {}
-    for root, _, files in os.walk(DATA):
+    for root, dirs, files in os.walk(DATA):
+        # Texts a reader imported through the app live in data/_custom and are
+        # no part of the corpus this manifest describes; _comparanda is bucketed
+        # below and reached explicitly, so it is not filtered here.
+        dirs[:] = [d for d in dirs if d != "_custom"]
         for f in files:
             if not f.endswith(".txt"):
                 continue

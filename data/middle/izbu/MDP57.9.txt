@@ -1,0 +1,50 @@
+---
+discipline: izbu omens
+period: Middle Babylonian
+provenance: Susa (Ville Royale, level A XII; end of the sukkalmah period, late 15th/early 14th c. BCE)
+publication: MDP 57, 9 (Labat 1974), Suse XII/6
+canonical_parallel: Summa izbu tablets I-IV (human births; only rare, indirect points of contact per Labat MDP 57 p.196 and Leichty TCS IV)
+counting: DIŠ
+source_note: Transcription from MDP 57 (Labat 1974) pp.199-200, Fig.22 (Face). Square brackets = editor's restoration; angle <> = scribal omission supplied by editor; (?)/(!) editorial marks dropped. Only the transliteration line kept (Akkadian normalisation in the edition omitted).
+---
+
+@obverse
+1. DIŠ MI₂ U₃.TU-ma pi-in-di-i DIR MU.NI SIG₅ E₂ U₃.TU i-TUK-ru₃
+2. DIŠ MI₂ U₃.TU-ma ha-li ma-li HUL-šu EŠ₂ AD-šu u₃ AMA₂-šu
+3. DIŠ MI₂ U₃.TU-ma ṣer-ni-it-ta DIR E₂ U₃.TU i-ZAH₂
+4. DIŠ MI₂ U₃.TU-ma ep-qa DIR HUL-šu EŠ₂ AD-šu u₃ AMA₂-šu
+5. DIŠ MI₂ U₃.TU-ma U₂.GIR₂ ma-li ERIN₂.ERIN₂ 2.30 TA E₂.GAL-šu i-bar-šu
+6. E₂ LU₂ is-sa₈-ap-pa-ah
+7. DIŠ MI₂ U₃.TU-ma SIG₇ DIR 2.30 GAL.MEŠ i-GAZ-šu E₂ DIŠ is-sa₈-ap-pa-ah
+8. DIŠ MI₂ U₃.TU-ma GINₓ ši₂-da-ši₂-ri TIR KUR₂ KALA.GA i-ZI-a
+9. E₂ LU₂ is-sa₈-ap-pa-ah
+10. DIŠ MI₂ U₃.TU-ma GE₆.GE₆ me-el-lu-uh-ha-nu MU.NI KUR₂ KALA.GA i-ZI-a
+11. E₂ U₃.TU i-TUK-in
+12. DIŠ MI₂ U₃.TU-ma IGI-šu 1 TA SAG.KI-šu GAR i-gi-da-lu MU.NI
+13. BAL 2.30 TIL 2.30 KILI₂ TA KUR I₃.GAL₂ ZI HUL-ti KUR i-TUR E₂ DIŠ is-sa₈-ap-pa-ah
+14. DIŠ MI₂ U₃.TU-ma IGI 15-šu NU I₃.GAL₂ E₂ LU₂ is-sa₈-ap-pa-ah
+15. DIŠ MI₂ U₃.TU-ma IGI 16-šu NU I₃.GAL₂ DIM₂.MA MU.NI
+16. DIŠ MI₂ U₃.TU-ma IGI.IGI-šu NU I₃.GAL₂-a KUR KALA.SAL IGI bu-še KUR BAR-ah
+17. i-ši-tuₓ u₃ di-li-ih-tuₓ TA KUR GAR-an 2.30 GAM-mu LU₂ IBILA NU TUK
+18. DIŠ MI₂ U₃.TU-ma 3 IGI-šu 2 TA 15 1 TA 16 GAR E₂ U₃.TU i-TUK-ru₃
+19. [DIŠ MI₂ U₃.]TU-ma 3 IGI-šu 2 TA 16 1 TA 15 GAR DUMU 2.30 1.20 i-DAB₂
+20. [E₂ L]U₂ is-sa₈-ap-pa-ah
+21. [DIŠ MI₂ U₃.T]U-ma 4 IGI-šu 2.30 GABA.RI NU TUK E₂ U₃.TU i-TUK-ru₃
+22. [DIŠ MI₂ U₃.T]U-ma GEŠTU 15-šu GAM ŠUB.BA SAG.KAL.MEŠ-a
+23. [DIŠ MI₂ U₃.T]U-ma GEŠTU 16-šu GAM ŠA₄.SU₃ ni-šu šer₈-ri-ši₂-na
+24. [EŠ₂ KU.BABBAR] i-pa-aš-ša₄-ra
+25. [DIŠ MI₂ U₃.TU]-ma DIB DINGIR GAR 2.30 we-du-tam i-TUK LU₂ MU NU ba-na-a GAR-an
+26. [DIŠ MI₂ U₃.TU-]ma pa-al-lu-ur-ta ma-ši-id ka-šu-šu GAR DINGIR.UGU i-RA
+27. [DIŠ MI₂ U₃.TU]-ma 2 da-pa-ti ma-ši₂-id KUR TA ṭuₓ-ba-ti GIN
+28. [........] 2.30 EŠ₂ KUR₂-šu i-GAM-uš
+29. [DIŠ MI₂ U₃.TU]-ma ṭup-pa ša₄ UZU ma-ši₂-id DIŠ HUL.ŠA₄ IGI
+30. [DIŠ MI₂ U₃.TU]-ma ke-zi₃-ir 2.30 ṭa₃-ri-du-tam GIN TUK DINGIR DIŠ
+31. [DIŠ MI₂ U₃.TU-]ma ma-li-i na-ši₂ EBURₓ i-šer₈ E₂ DIŠ i-TUK-ru₃
+32. [DIŠ MI₂ U₃.TU-ma] GEŠTU.MEŠ-šu NU I₃.GAL₂.MEŠ A₂.DAM.MEŠ-a
+33. [KAR.MEŠ-'u] E₂ DIŠ i-har-ru₃-ub
+34. [DIŠ MI₂ U₃.TU-ma GEŠTU].MEŠ-šu na-hi-ra-šu u₃ IGI.IGI-šu NU I₃.GAL₂
+35. [... ...] DIŠ DINGIR-šu TAK₄-šu
+36. [DIŠ MI₂ U₃.TU-ma 1 ZU₂.MEŠ]-šu wa-ṣa₂-at DINGIR te-ša₄-a EŠ₂ KUR ŠUB.BA TUK DINGIR DIŠ
+37. [DIŠ MI₂ U₃.TU-ma 2 ZU₂.MEŠ]-šu wa-ṣa₂-a 2.30 U₄.MEŠ-šu i-TIL ni-ri-ma TUK DINGIR DIŠ
+38. [DIŠ MI₂ U₃.TU-ma ZU₂.MEŠ]-šu ka-lu-ši₂-na-ma wa-ṣa₂-a
+39. [... ...] ŠA₄.SU₃ TUK DINGIR DIŠ

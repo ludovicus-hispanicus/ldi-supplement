@@ -1,0 +1,55 @@
+---
+discipline: diagnostic omens
+period: Neo Babylonian
+provenance: Babylon (BM collection; eBL). Earlier given as Sippar, from eBL under the wrong number BM 60744
+recension: canonical Sakikkû Tablet 3, manuscript C (Schmidtchen 2021 BAM 13)
+counting: line
+series: Sakikkû (Diagnostic Handbook) Tablet 3
+source: "Schmidtchen 2021 (BAM 13), Tafel 3 score pp. 246-256, the rows of ms C, read from the PDF's text layer (assets/literature/schmidtchen2021.pdf) on 2026-09-25 with sub- and superscripts taken from type size and position; replaces an AI-OCR extraction that had dropped Schmidtchen's damage marks. Line labels are Schmidtchen's entry numbers; a '#' line gives the line of ms C where a new side or column begins."
+note: "Logograms uppercase, syllabic lowercase, {} determinative, [] break/restoration (dropped in preserved-only), x illegible (always lowercase, never with '#'; XX and XXX are the numeral logograms), '#' after a damaged sign. Schmidtchen's half-brackets for damage at the top, at the bottom, and their mixed forms (also where a half-bracket pairs with a full bracket) are all written '#': damaged but legible; an unmatched half-bracket in his print marks the one sign next to it. '/' is his tablet line break inside an entry; his '(Strich)' becomes '$ single ruling' after the entry ('(Strich?)' is dropped). Catchline and colophon, where the manuscript has them, are under @catchline and @colophon (not counted)."
+---
+
+@column 1
+#note: ms C i1
+1. [... TE]-hi#?
+2. [...] x / [... NU] TE#?-šu₂
+3. [...]
+4. [...] (?)
+5. [... GI]G-ma TIN
+6. [...] x KAM (leer) / [... G]IG-ma TIN
+7. [... GI]G-ma TIN
+8. [...] u₂-kal-<la> / [...]
+9. [... T]IN
+10. [...]
+11. [...] DAB#-su
+12. [...] x UGU! MUNUS / [... E]N.NA
+13. [...] x / [... I]L₂ ŠA₃ / [TUK EN].NA
+14. [...] x / [...] x / [...] x
+@column 2
+#note: ms C ii1
+33. DIŠ SAG.DU-su i-ṣa-ad₂! u kin₃-ṣa-a-šu₂ ka#-ṣa-[a ...]
+34. DIŠ SAG.DU-su i-ṭa-mu GIR₃-šu₂ ša₂ 15 u₂-kan-na#?-an#? [...] / u₂-šap-šaq-ma (leer) [x (x)]
+35. DIŠ SAG.DU-su i-ṭa-mu GIR₃<<.II>>-šu₂ ša₂ 150 u₂#-[...]
+36. DIŠ SAG.DU-su i-da-al SAG.DU#-su i-šag-g[um₂] / GEŠTU.II-šu₂ GU₃.DE₂.MEŠ ŠU.SI.MEŠ-šu₂ u₂-zaq-qa-ta#-šu₂# DAB#-it GIDIM₇
+37. DIŠ SAG.DU-su ana šuk-lul-ti-šu₂ SA uk-tal-lim UŠ₂
+38. DIŠ SAG.DU-su ana šuk-lul-ti-šu₂ SA NU TUK UŠ₂
+39. DIŠ SAG.DU-su ti-ik#!-ka-šu u ša₂#-pu-la-šu₂ DIŠ-niš GU₇.MEŠ-šu₂ SA.DUGUD
+40. DIŠ SAG.DU-su DAB.DAB-su GU₂-su TAG.TAG-su GABA-su GU₇.MEŠ-šu₂# / ŠA₃!-šu₂ GAZ.MEŠ-šu₂ pi-qam la pi-qam in-naš-ši!? GU₇ u NAG NU GUR.RA-ma / GU₇! u NAG {d}15 MU E₂ er-bet-ta UŠ.MEŠ-šu₂ / ša₂-niš ana MUNUS MU a-ri₃ u sa-ma/ba?-li šal-šiš ana KI.SIKIL.BAN₃.DA / M KI!.GUL u aš₂-tam#-mu-u#
+41. DIŠ SAG.DU-su DAB.DAB-su u KUM₂ ŠUB.ŠUB-su ŠU {d!}15
+42. DIŠ SAG.DU-su# DAB#.DAB#-su u KUM₂ NU# TUK# ŠU {d}15#
+43. DIŠ SAG.DU-su DAB.DAB-su# KUM₂ DIŠ#-[ni]š? TUKUR₂#-su GIG#-[su] / TAG₄-šum-ma NIG₂.NIGIN TUK#-ši#-šum#-ma UD#?-ma# NIG₂#.LAL#!-šu₂#! LA₂#? [...]-šum#-ma# / ina# NU# ZU#-u₂# u₂#-rap#-pad# GEN₇# [DAB(-it) GI]DIM₇ {d}KAMADₓ#(DIM₁₁).[ME ...]
+44. DIŠ# SAG#.DU#-su# TEŠ₂#.[BI -s]u ŠU SAG.H[UL.HA.ZA]
+45. DIŠ# SAG#.DU#-su# i#-tar#-ru#-ur GU₂-su u GU₂.MURGU#-šu₂ [...] / KA#-šu₂# DAB#-ma# at#-ma-a NU# ZU#? ina KA#-šu₂ UH₂#.M[EŠ ...] / [x x (x)] x x x x (x x) [x (x)] x x [...]
+@column 3
+#note: ms C iii1′
+73. [... A₂].UR₂#.MEŠ#-šu₂# DIŠ#-niš# G[U₇? ...] :? x (x) [x]-qat₃?-ti#? / NI.ŠI
+74. [... i-ṭ]a-mu pu-qud-de-e {d}x [...]
+75. [...] u MUD₂ MUD ŠUB.ŠUB-a ŠU {d} [...]
+76. [... SI]G₃-iṣ-ma u MUD₂ i-ha-hu ŠU {d}MAŠ#.TAB#.B[A (x)]UŠ₂#?
+77. [...]-šu₂# SIG₃-iṣ-ma ha-si-si-šu₂ ṣa-bit# ta#-tab-ba-lam# GUR-ma DAB-bat / u₈-i DU₁₁.GA ŠU DINGIR šag-ga#-ši na-kud UŠ₂
+78. DIŠ ina# SAG.DU-šu₂ SIG₃-iṣ-ma SA SAG.KI.II-šu₂# <ŠU.II-šu₂> u# GIR₃.II-šu₂ DIŠ-niš ZI#-a# / SA₅ u i-mim ŠU DINGIR TI
+79. DIŠ ina SAG.DU-šu₂ SIG₃-iṣ-ma MIR.SES ŠUB.ŠUB-su IGI.MEŠ-šu₂ SA₅ u SIG₇# / GEN₇ DAB-su ŠUB-šu₂ UMUŠ!-šu₂ KUR₂-šum-ma i-ṭa-mu DAB#-it {d}KAMADₓ(DIM₁₀).ME#.LAGAB / UD.MEŠ-šu₂ GID₂.MEŠ <<DIŠ>>-ma UŠ₂
+80. DIŠ# ina SAG.DU-šu₂ u MURUB₄-šu₂ SIG₃-iṣ ŠU {d}15 ana {na₄}NUNUZ.MEŠ
+81. [DIŠ] TA SAG.DU-šu₂ EN šuk-lul-ti-šu₂ SA#.MEŠ-šu₂ i-nu-uš-šu₂ NU TIN
+82. [DIŠ] TA# SAG#.DU#-šu₂# EN# MURUB₄#-šu₂# KUM₂# TA# MURUB₄-šu₂ EN GIR₃.II-šu₂ SED / [S]AG ŠA₃/KI!-šu₂ DAB.DAB-su A₂{!II}-šu₂ u₂-na-aš-šak ina {giš}MA₂! iš-r[iq] / DINGIR ka-a-ri DAB-su BUR₂-ma TIN
+83. [... T]A SAG.DU-šu₂ EN MURUB₄-šu₂ SIG₇ TA MURUB₄-šu₂ EN GIR₃.II-šu₂ S[A₅?] / ŠU.II-šu₂# KUM₂#?-ma# SILIM?-ma [...]

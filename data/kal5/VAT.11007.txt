@@ -1,5 +1,5 @@
 ---
-genre: extispicy omens
+discipline: extispicy omens
 period: Neo-Assyrian
 provenance: Assur
 tradition: Assyrian
@@ -9,24 +9,26 @@ exclude: true   # KAL 5 supplementary witness (Heeßel 2012); held out of the ma
 source_note: Transliteration auto-extracted from the KAL 5 PDF (Heeßel 2012) and glyph-remapped (·→š ◊→ṣ ¿→ḫ ∞→Š ®→ā ∂→ē †→ṭ); apparatus/translation removed; not hand-collated. Reference LDI 0.663 on 95 tokens.
 ---
 @obverse
-Die Vorderseite ist zu zerstört, um eine Transliteration vorlegen zu können.
+$ Die Vorderseite ist zu zerstört, um eine Transliteration vorlegen zu können.
 @reverse
-1’. [BE SILIM k]i-⸢ ma⸣ x [ ]
-2’. [BE SILIM] ki-ma LAL [ ]
-3’. [BE SILI]M ki-ma BAR [ ]
-4’. [BE SIL]IM ki-ma KASKAL [ ]
-5’. [BE] SILIM ki-ma GI [ ] [ ]
-6’. [BE] SILIM ki-ma TU [ ] [ ]
-7’. [BE] SILIM ki-ma KUR AN.GE6 © BE SI[LIM ]
-Nr. 27-28 123
-8’. [BE] SILIM ki-ma NE [ ]
-9’. [BE] SILIM ki-ma GIŠ man x [ ]
-10’. [BE] ⸢ SILIM⸣ ki-ma KÁM -ma BÙR x x [ ]
-11’. [BE] SILIM ki-ma KÁM -ma ina ŠÀ [ ]
-12’. [BE] SILIM ki-ma KÁM -ma KI.MIN-m[a? ]
-13’. [BE] SILIM ⸢ki⸣-ma AL.TE [ ]
-14’. [BE] SILIM ki-ma ŠIBIR x [ ]
-15’. [BE] SILIM ki-ma ŠIBIR x [ ]
-16’. [BE] SILIM ki-ma giš⸢Ù⸣.[ŠUB ]
-17’. [BE SILIM ki-m]a giš[ ]
-18’. [ ] x [ ]
+1’. [BE SILIM k]i- ma# x [...]
+2’. [BE SILIM] ki-ma LAL [...]
+3’. [BE SILI]M ki-ma BAR [...]
+4’. [BE SIL]IM ki-ma KASKAL [...]
+5’. [BE] SILIM ki-ma GI [...] [...]
+6’. [BE] SILIM ki-ma TU [...] [...]
+$ single ruling
+7’. [BE] SILIM ki-ma KUR AN.GE₆ © BE SI[LIM ...]
+8’. [BE] SILIM ki-ma NE [...]
+9’. [BE] SILIM ki-ma GIŠ man x [...]
+$ single ruling
+10’. [BE] SILIM# ki-ma KAM₂-ma BUR₃ x x [...]
+11’. [BE] SILIM ki-ma KAM₂-ma ina ŠA₃ [...]
+12’. [BE] SILIM ki-ma KAM₂-ma KI.MIN-m[a? ...]
+13’. [BE] SILIM ki#-ma AL.TE [...]
+14’. [BE] SILIM ki-ma ŠIBIR x [...]
+15’. [BE] SILIM ki-ma ŠIBIR x [...]
+16’. [BE] SILIM ki-ma {giš}U₃#.[ŠUB ...]
+$ single ruling
+17’. [BE SILIM ki-m]a giš [...]
+18’. [...] x [...]

@@ -1,6 +1,4 @@
-streamlit
-pandas
-plotly
-PyYAML
-streamlit-ace
-pywebview        # desktop window for desktop.py (real CPython → eBL fetch + disk persistence)
+# The index and the tables need only these two (Python 3.11 or later).
+# Pinned to the versions the paper's numbers were computed with.
+pandas==3.0.0
+PyYAML==6.0.3

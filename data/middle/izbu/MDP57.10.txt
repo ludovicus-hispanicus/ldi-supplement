@@ -1,0 +1,96 @@
+---
+discipline: izbu omens
+period: Middle Babylonian
+provenance: Susa (Ville Royale, level A XII; end of the sukkalmah period, late 15th/early 14th c. BCE)
+publication: MDP 57, 10 (Labat 1974), Suse XII/4
+colophon: 71 omens (naphar 71), hand of Ili-ma-ilu; ruling/lower edge signed Šurri-Šamaš
+canonical_parallel: Summa izbu (animal teratology; sow/piglet, cf. izbu tablets 20-23 domestic animals); only indirect contact per Labat MDP 57 p.196
+counting: DIŠ
+source_note: Transcription from MDP 57 (Labat 1974) pp.221-224 (Obv 1-43, Rev 1-35). Subject = MÍ.ŠAH (šumma šahītu, "if a sow"). Square brackets = editor's restoration; angle <> = scribal omission supplied; (?)/(!) editorial marks dropped; only the transliteration line kept.
+---
+
+@obverse
+1. DIŠ MI₂.ŠAH LU₂ GINₓ <UDU.>NITA SIG₂ DIR E₂ šu DUR₂-bat-su₂ KUR₂-ar
+2. DIŠ MI₂.ŠAH U₃.TU-ma UGU ŠA₃.TIR UR E₂ ša₃-tu NIŠ-ni
+3. DIŠ MI₂.ŠAH U₃.TU-ma TUR-ša₃ EŠ₂ IGI.GIN-ša₃ KUR₂-ir 3.20 KUR NIŠ-ni
+4. DIŠ MI₂.ŠAH U₃.TU-ma i-zi-ir ŠA₃.TIR KUR GAL
+5. DIŠ MI₂.ŠAH U₃.TU-ma TUR-ša₃ na-ša₃-at NU E₂.MEŠ
+6. i-te-ne-er-ru-ub EŠ₂ ZAH₂-aq E₂ EN-ša₃-a
+7. DIŠ MI₂.ŠAH U₃.TU-ma ki₂-ri-im-ma-ša₃ na-ša₃-at
+8. NU E₂.MEŠ i-te-ne-er-ru-ub DIM₂.MA MU-šu
+9. DIŠ MI₂.ŠAH iš-še-gu KUR-bu MAN-tum MI₂ GAM-mu
+10. DIŠ MI₂.ŠAH EŠ₂ UGU NU GIR EŠ₂ UGU SUKUD KUR₂ KUR DA MI₂ A.KA DIM₂-uš
+11. DIŠ MI₂.ŠAH at-nu-tu₂-ša₃ IGI-ša₃ GUB-zu ŠA₃.TIR U₄ MI₂ BA.TIL
+12. DIŠ MI₂.ŠAH 1 U₃.TU E₂ EN-ša₃ i-ra-aq
+13. DIŠ MI₂.ŠAH 2 U₃.TU TUR E₂-ša₃ MAN-tum ŠA₃.TIR
+14. DIŠ MI₂.ŠAH 3 U₃.TU tam-ṭi-tu KUR HUL-ti
+15. DIŠ MI₂.ŠAH NU GIR U₃.TU BAL KUR₂.MEŠ ŠA₃.TIR DAM NU DAM
+16. DIŠ MI₂.ŠAH U₃.TU-ma SAG-su₂ NU I₃.GAL₂ ZI.GA SAG DAM NU DAM TAK₄-bu
+17. DIŠ MI₂.ŠAH U₃.TU-ma SAG-su₂ KUR₂ MI₂ EŠ₂ DAM-ša₃ EŠ₂ HUL-ti KUR-bi u₃ GAM
+18. DIŠ MI₂.ŠAH U₃.TU-ma SAG-su₂ NU ša₃ GIR DIM₂.MA MU-šu
+19. DIŠ MI₂.ŠAH U₃.TU-ma 2 SAG.DU-šu KUR-bu MAN-tum BAR-tum MI₂ A.KA DIM₂-uš
+20. DIŠ MI₂.ŠAH U₃.TU-ma IGI-šu TA SAG.KI-šu GAR i-gi-da-ru
+21. MU-šu KUR-ut 3.20 KIŠ-ti ŠA₃.TIR KUR BAR-ah
+22. DIŠ MI₂.ŠAH U₃.TU-ma 1 IGI-šu TA SAG-šu GAR DIM₂.MA MU-šu
+23. DIŠ IGI 15-šu NU I₃.GAL₂ KUR HUL-ti NIŠ UR <ŠA₃.>TIR MI₂ A.KA DIM₂-uš
+24. DIŠ IGI 2.30-šu NU I₃.GAL₂ KUR KUR₂ i-har-ru-ub MI₂ DUGUD-it
+25. DIŠ IGI 15-šu KUR₂-at KUR₂ KUR KUR-ad MI₂ A.KA DIM₂-uš
+26. DIŠ IGI 2.30-šu KUR₂-at KUR KUR₂ KUR-ad MI₂ DUGUD-it
+27. DIŠ IGI 15-šu ša₃ NU GIR E₂ LU₂ TUR MI₂ A.KA DIM₂-uš
+28. DIŠ IGI 2.30-šu ša₃ NU GIR E₂ LU₂ DAGAL.LA MI₂ DUGUD-it
+29. DIŠ IGI 15-šu 2 KUR₂ a-da-ar-ri-is LU₂ MU TUK-ši₂
+30. DIŠ IGI 2.30-šu 2 KUR₂ i-da-ar-ri-sa₃-an-ni LU₂ BAR-tam TUK-ši₂
+31. DIŠ 3 IGI-šu 3.20 ELLAT.MEŠ TUK-ši₂
+32. DIŠ 3 IGI-šu-ma GI.NA-tum KUR₂-ru KUR SAL.HUL-ti
+33. DIŠ 4 IGI-šu 3.20 GABA NU TUK-ši₂ DAGAL.LA-aš KUR BAL GID₂.DA
+34. DIŠ ka-aja-nu-tu KUR₂-ru KUR in-ne-eš-šu
+35. DIŠ IGI-šu NU I₃.GAL₂ ŠA₃.TIR NIŠ UR KUR GAL-ti
+36. DIŠ IGI-šu KUR₂-ru MI₂ A.KA DIM₂-uš KUR HUL-ti TUR KUR ZI.GA SAG
+37. DIŠ IGI-šu ša₃ la GIR KUR in-ne-eš-šu MI₂ A.KA DIM₂ ŠA₃.TIR
+38. DIŠ GEŠTU 15-šu NU I₃.GAL₂ UR KUR NIŠ-ni E₂ LU₂ TUR ŠA₃.TIR
+39. DIŠ GEŠTU 2.30-šu NU I₃.GAL₂ UR KUR KUR₂ NIŠ-ni E₂ LU₂ DAGAL.LA
+40. DIŠ GEŠTU 15-šu KUR₂-at UR KUR <NIŠ>-ni bar-tum I₃.GAL₂
+41. DIŠ GEŠTU 2.30-šu KUR₂-at UR KUR KUR₂ NIŠ-ni KUR₂ GAZ-ak
+42. DIŠ GEŠTU 15-šu ša₃ NU GIR KUR HUL-ti NIŠ UR-mi
+43. DIŠ GEŠTU 2.30-šu ša₃ NU GIR KUR SIG₅-ti UR KUR KUR₂ NIŠ-ni
+
+@reverse
+1. DIŠ [GEŠ]TU 15-šu 2 ELLAT i-šal-la-ṭan-ni [... ...]
+2. DIŠ [GEŠ]TU 2.30-šu 2 KUR₂ A₂.ME-su₂ i-šal-la-as-su₂
+3. DIŠ GEŠTU-šu NU I₃.GAL₂ KUR HUL-ti TUR KUR E₂ LU₂ BAR-ah
+4. DIŠ GEŠTU-šu KUR₂-ra KUR₂ KUR ŠUB.BA ŠA₃.TIR NIŠ UR [KUR]
+5. DIŠ GEŠTU-šu ša₃ NU GIR DIM₂.MA MU-šu
+6. DIŠ LU.UŠ₂-šu NU I₃.GAL₂ BAR-ah E₂ LU₂
+7. DIŠ LU.UŠ₂-šu KUR₂-ur₂ NIŠ UR HUL ŠA₃-bi
+8. DIŠ LU.UŠ₂-šu 2 KUR-bu MAN-tum KUR HUL MI₂ A.KA DIM₂-uš
+9. DIŠ LU.UŠ₂-šu ša₃ la GIR KUR in-ne-eš-šu E₂ LU₂ BAR-ah
+10. DIŠ GU₂-su₂ GABA-su₂ DAGAL-šu A₂.ZI-šu NU IGI šu-ha-ta-šu
+11. [S]A₅ I₃.GAL₂ lu 2 lu KUR₂-kur lu NU I₃.GAL₂ lu ša₃ NU GIR
+12. ŠUB E₂ DAGAL-ti NU me-še-er-ti KUR BIR-ah
+13. DIŠ SUH-MU-šu SA₅ I₃.GAL₂ TA x mi NU me-še-er-ti
+14. lu 2 lu KUR₂-kur lu <NU> I₃.GAL₂ lu ša₃ NU GIR DIM₂.MA MU-šu
+15. DIŠ 2.30-šu SA₅ I₃.GAL₂ TA x x mi NU me-še-er-ti
+16. lu 2 lu KUR₂ lu NU I₃.GAL₂ lu NU ša₃ NU GIR KUR KUR₂ BIR-ah
+17. DIŠ GIR₃ 15-šu GAL₂-ša₃ TUR KUR NIŠ UR-mi
+18. DIŠ GIR₃ 2.30-šu GAL₂-ša₃ DAGAL.LA KUR UR KUR KUR₂ NIŠ-ni
+19. DIŠ GIR₃ 15-šu 2 IGI-tu NU-lu 2 EGIR 3.20 ELLAT TUK-ši₂
+20. DIŠ GIR₃ 2.30-šu 2 IGI-tu NU-lu 2 EGIR KUR₂ A₂.ME TUK-ši₂
+21. DIŠ GIR₃ 15-šu NU I₃.GAL₂ KUR KUR ŠUB.BA-at
+22. DIŠ GIR₃ 2.30-šu NU I₃.GAL₂ KUR KUR₂ ŠUB.BA-at
+23. DIŠ GIR₃ 15-šu KUR₂-at KUR₂ dab₂-di KUR GAZ-ak
+24. DIŠ GIR₃ 2.30-šu KUR₂-at KUR₂ dab₂-di
+25. DIŠ GIR₃ 15-šu ša₃ NU GIR KUR HUL-ti
+26. DIŠ GIR₃ 2.30-šu ša₃ NU GIR KUR SIG₅-ti
+27. DIŠ GIR₃-šu NU I₃.GAL₂ KUR₂ KUR KUR-ad
+28. DIŠ GIR₃.MEŠ-šu KUR₂-ru ŠUB ERIN₂-ni-a
+29. DIŠ GIR₃-šu ša₃ la GIR KUR in-ne-eš-šu DIŠ 3 GIR₃-šu
+30. DIŠ 2 GIR₃-šu ŠUB.BA 1 GIR₃-šu KUR TUR KUR GAL
+31. DIŠ ir-ru-šu NU I₃.GAL₂ NU-lu EŠ₂ EDIN NU KI.TA GAR-nu NIG₂ KUR BAR-ah
+32. DIŠ 2 GIR₂+ZAL-šu DUMU 2.30 GABA-ra NU TUK-šu ša₃ EDIN
+33. DIŠ 2 GIR₂+ZAL-šu-ma it-gu-ra KUR HUL-ti MAN-tum
+34. DIŠ qi₂-in-na-as-su₂ NU I₃.GAL₂ KUR KALA.SAL IGI-mar
+35. DIŠ LAGAB-uq ZAH₂ KUR-ti
+
+@colophon
+36. MU.BI NIGIN 60+11 ŠU I₃-li-ma-ilu
+37. {m}šu-ur₂-ri-{d}UTU

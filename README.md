@@ -8,17 +8,22 @@ sensitivity tests are the whole of it.
       compute_ratios.py     the index: tokenizer, the three measures, the
                             counting conventions the paper varies
       reproduce_tables.py   regenerates every table in the paper from data/
+      reproduce_text.py     the numbers the paper gives in its running text
+                            but in no table
       scripts/              the analysis helpers used to prepare the article
-      data/                 the corpus: 196 texts, 6,990 omens, with the
-                            per-text metadata (period, genre, edition,
+      data/                 the corpus: 194 texts, 7,212 omens, with the
+                            per-text metadata (period, discipline, edition,
                             segmentation rule) in each file's front matter
+                            (281 files; the 87 marked `exclude: true`
+                            are kept for reference and not scored)
 
     running it
 
       pip install -r requirements.txt
       python reproduce_tables.py
+      python reproduce_text.py
 
-    Python 3.10+, pandas and PyYAML. Takes about five minutes.
+    Python 3.11+, pandas and PyYAML. Each takes about five minutes.
 
 Each table is printed with the label it carries in the paper, so any number in
 the article can be traced to the corpus it came from.

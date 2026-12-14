@@ -1,5 +1,5 @@
 ---
-genre: izbu omens
+discipline: izbu omens
 period: Middle Assyrian
 provenance: Aššur (archive N1; Ass 2974a, findspot hE4II, Hof 6m östl. Cella)
 counting: line
@@ -10,7 +10,7 @@ source_note: >
   Middle Assyrian tablet carrying terrestrial omina (obverse, too fragmentary to
   score — omitted here) and 'šumma izbu aḫû' animal omens (reverse, scored). Read
   off Heeßel's KAL 1 edition (no. 47). Half-brackets (damaged-but-legible) rendered
-  as '#'; [ ] = restoration/break; x = illegible; {} = determinative. Notably
+  as '#'; [...] = restoration/break; x = illegible; {} = determinative. Notably
   logographic: Gilgameš = {d}BÌL.GA.MES, GÉME = amūtu "omen" (K 8639 parallel).
 note: >
   The ONLY Middle Assyrian izbu witness presently known, and badly preserved
@@ -21,21 +21,21 @@ note: >
 ---
 
 @reverse
-1. DIŠ# MIN DÀRA GAR# [...]
+1. DIŠ# MIN DARA₃ GAR# [...]
 2. DIŠ MIN a-lim GAR x [...]
-3. [DIŠ] MIN ANŠE.KUR.RA GAR GÉME {d}B[ÌL.GA.MES ...]
+3. [DIŠ] MIN ANŠE.KUR.RA GAR GEME₂ {d}B[IL₃.GA.MES ...]
 4. DIŠ MIN ANŠE GAR me-er-eš-t[i ...]
-5. DIŠ MIN GU₄ GAR LUGAL ÚŠ LUGAL KÚR-m[a ZI-ma KUR-su BIR-aḫ]
-6. DIŠ MIN UR.MAḪ GAR LUGAL dan-nu i-te#-[...]
-7. [DIŠ MIN Š]AḪ GAR {giš}TUKUL LUGAL i-ma-q[u-tu]
-8. [DIŠ MIN] BA#.AL.GIM{ku6} GAR SU.GU₇ ša NU ZU x# [...]
-9. [DIŠ MIN SÚ]N GAR GÉME {d}BÌL.G[A.MES ...]
+5. DIŠ MIN GU₄ GAR LUGAL UŠ₂ LUGAL KUR₂-m[a ZI-ma KUR-su BIR-ah]
+6. DIŠ MIN UR.MAH GAR LUGAL dan-nu i-te#-[...]
+7. [DIŠ MIN Š]AH GAR {giš}TUKUL LUGAL i-ma-q[u-tu]
+8. [DIŠ MIN] BA#.AL.GIM{ku₆} GAR SU.GU₇ ša NU ZU x# [...]
+9. [DIŠ MIN SU]N₂ GAR GEME₂ {d}BIL₃.G[A.MES ...]
 10. [DIŠ MIN x] GAR [...]
 11. [DIŠ MIN x] GAR [...]
 12. DIŠ# MIN# x GAR [...]
-13. DIŠ MIN ÁB.ZA.ZA GAR [...]
+13. DIŠ MIN AB₂.ZA.ZA GAR [...]
 14. DIŠ MIN UGA{mušen} GAR [...]
-15. DIŠ MIN BÍL.ZA.ZA [GAR ...]
+15. DIŠ MIN BIL₂.ZA.ZA [GAR ...]
 16. DIŠ MIN KU₆ [...]
 17. DIŠ MIN MUŠ [...]
 18. [DIŠ MI]N a-su [...]

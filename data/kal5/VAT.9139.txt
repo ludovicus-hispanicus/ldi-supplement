@@ -1,5 +1,5 @@
 ---
-genre: extispicy omens
+discipline: extispicy omens
 period: Middle Assyrian
 provenance: Assur
 tradition: Assyrian
@@ -9,14 +9,16 @@ exclude: true   # KAL 5 supplementary witness (Heeßel 2012); held out of the ma
 source_note: Transliteration auto-extracted from the KAL 5 PDF (Heeßel 2012) and glyph-remapped (·→š ◊→ṣ ¿→ḫ ∞→Š ®→ā ∂→ē †→ṭ); apparatus/translation removed; not hand-collated. Reference LDI 0.375 on 56 tokens.
 ---
 @obverse
-l. Kol. 1’-4’ Zu fragmentarisch für eine Umschrift
+$ l. Kol. 1’-4’ Zu fragmentarisch für eine Umschrift
 r. Kol. 1’ Spuren
-2’. LAL.MEŠ [ ]
-3’. ne pi [ ]
-BE __________ M[AN?_____________________________]
-4’. DUB-pi ḪA.L [A ni-ṣir-ti ba-ru-ti nag-bu ša i-na GÁN.DIŠ ]
-5’. dÉ-a ib-[nu-ú NU.UM.ME ṭù-um ša i-na ŠÀ šu-]
-6’. ºi pe-[tu-ú i-na šu-ta-bu-ul-te ]
-7’. ši-kin ŠU [.SI 7-tu4 BE ne-re-eb ḪA.LA ZAG ù GÙB ]
+2’. LAL.MEŠ [...]
+3’. ne pi [...]
+$ single ruling
+BE M[AN?]
+$ single ruling
+4’. DUB-pi HA.L [A ni-ṣir-ti ba-ru-ti nag-bu ša i-na GAN₂.DIŠ ...]
+5’. {d}E₂-a ib-[nu-u₂ NU.UM.ME ṭu₃-um ša i-na ŠA₃ šu-]
+6’. ºi pe-[tu-u₂ i-na šu-ta-bu-ul-te ...]
+7’. ši-kin ŠU [.SI 7-tu₄ BE ne-re-eb HA.LA ZAG u₃ GUB₃ ...]
 8’. uk-tin-n[u 7-ma li-ºi-ib um-ma-ti uk-tin-nu]
-9’. ⸢né -re-eb⸣ [ši-kin ŠU.SI ni-ṣi-ir-ta a-bu-um]
+9’. ne₂#-re#-eb# [ši-kin ŠU.SI ni-ṣi-ir-ta a-bu-um]

@@ -1,23 +1,31 @@
 ---
-genre: diagnostic omens
+discipline: diagnostic omens
 period: Neo Babylonian
 provenance: Uruk (LKU.65)
 recension: canonical Sakikkû Tablet 14, manuscript L (Schmidtchen 2021 BAM 13)
 counting: line
 series: Sakikkû (Diagnostic Handbook) Tablet 14
-source: extracted from Schmidtchen 2021 Tafel 14 edition (score), manuscript L rows only; see scripts/parse_sakikku_text.py. Single-manuscript witness (fragmentary).
-note: Logograms uppercase, syllabic lowercase, [] restoration (dropped in preserved-only), x illegible; sign indices as unicode subscripts; right/left numbers 15/150 normalised to ZAG/GUB₃. Damage half-brackets stripped (damaged-but-legible signs kept). Divine/other determinatives left as lowercase prefixes (LDI-neutral). Entry numbers = canonical Tablet 14 lines; Stichzeile/Kolophon labelled.
+source: "Schmidtchen 2021 (BAM 13), Tafel 14 score pp. 563-580, the rows of ms L, read from the PDF's text layer (assets/literature/schmidtchen2021.pdf) on 2026-09-25 with sub- and superscripts taken from type size and position; replaces an AI-OCR extraction that had dropped Schmidtchen's damage marks. Line labels are Schmidtchen's entry numbers; a '#' line gives the line of ms L where a new side or column begins."
+note: "Logograms uppercase, syllabic lowercase, {} determinative, [] break/restoration (dropped in preserved-only), x illegible (always lowercase, never with '#'; XX and XXX are the numeral logograms), '#' after a damaged sign. Schmidtchen's half-brackets for damage at the top, at the bottom, and their mixed forms (also where a half-bracket pairs with a full bracket) are all written '#': damaged but legible; an unmatched half-bracket in his print marks the one sign next to it. '/' is his tablet line break inside an entry; his '(Strich)' becomes '$ single ruling' after the entry ('(Strich?)' is dropped). Catchline and colophon, where the manuscript has them, are under @catchline and @colophon (not counted)."
 ---
 
-@text
-116. [... tar-k]a, auszuschließen.
-241′. [ ] šá KI.TA GÌRII-šú te-bi SAG.D[U …]
-242′. [ ] x-bit-ma GÌR-šú šá GUB₃ : ZAG ú-[kan-na-an ]
-243′. [ ]II-šú DU-ku-ma šá ŠUII-šú ne-e-ḫu [ ]
-244′. [ GÌ]RII-šú DU-ku-ma šá ŠUII-šú GAR-nu KI.TA [ ]
-245′. [DIŠ] SA GÌRII-šú ZI-ú IGIII-šú ana ÍL [ ] [ ] u SAG ŠÀ-šú KÚM Š[U ]
-246′. [DIŠ] TA DU₈
-247′. [DIŠ] TA DU₈
-# Stichzeile. [ ] UD.1.KAM GIG-ma ina SAG.DU [...]
-# Kolophon. [1]2-ú DUB ana GIG ina TE-k[a ...]
-# Kolophon. UD-ma ana É GIG KA.PIRIG DU-[ku ...]
+@obverse
+#note: ms L 1′
+241′. [...] ša₂# KI#.TA# GIR₃#.II#-šu₂# te#-bi# SAG#.D[U ...]
+242′. [...] x-bit-ma GIR₃-šu₂ ša₂ 150 : ZAG u₂#-[kan-na-an ...]
+243′. [...].II-šu₂ DU-ku-ma ša₂ ŠU.II-šu₂ ne-e-hu [...]
+244′. [... GI]R₃.II-šu₂ DU-ku-ma ša₂ ŠU.II-šu₂ GAR-nu KI.TA# [...]
+245′. [DIŠ] SA# GIR₃.II-šu₂ ZI-u₂ IGI.II-šu₂ ana IL₂# [...] / [...] u SAG ŠA₃-šu₂ KUM₂ Š[U ...]
+246′. [DIŠ] TA DU₈!? ZI.IN.GI-šu₂ KUM₂ [...]
+247′. [DIŠ] TA DU₈!? ZI.IN.GI-šu₂ KU[M₂ ...] / [...] šum₄-ma GIG-su (leer) [...]
+$ single ruling
+@catchline
+#note: ms L 10′
+248′. [... ] UD.1.KAM GIG-ma ina SAG.DU# [...]
+@colophon
+#note: ms L 11′
+249′. [1]2-u₂ DUB ana GIG ina TE-k[a ...]
+#note: ms L 12′
+250′. UD#-ma# ana# E₂# GIG# KA#.PIRIG# DU#-[ku ...]
+#note: ms L 13′
+251′. GABA.RI KA₂.DINGIR GEN₇ SUMUN-šu₂ S[AR-ma ...]
